@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 40" fill="none">
+  <rect x="2" y="4" width="32" height="32" rx="9" fill="#0EA57A"/>
+  <path d="M9.5 12.5L16.5 28H19.5L26.5 12.5H22L18 22L14 12.5H9.5Z" fill="#FFFFFF"/>
+  <circle cx="26" cy="27" r="2.6" fill="#0B1120"/>
+  <text x="44" y="27" fill="#0F172A" font-family="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em">Velo<tspan fill="#0EA57A">Clip</tspan></text>
+</svg>
