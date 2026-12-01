@@ -33,7 +33,7 @@ def rejects_caption_value(call):
 
 
 def main(data):
-    os.environ.update(PEAKCUT_DATA=data, DATABASE_URL="", PEAKCUT_ACCOUNTS="0")
+    os.environ.update(VELOCLIP_DATA=data, DATABASE_URL="", VELOCLIP_ACCOUNTS="0")
     from studio import auth, brain, creators, ctx, db, jobs, render, roman, server
 
     db.init()

@@ -1,10 +1,10 @@
 """Clip anyway: when the AI finds nothing clip-worthy in a video, the person can ask again and get the best moments
 there are. The transcript is reused (not written again), the AI is told it must return moments, and if
-it still returns none the loudest stretches with speech are taken. With PEAKCUT_TIDY=1 a video with no clips keeps
+it still returns none the loudest stretches with speech are taken. With VELOCLIP_TIDY=1 a video with no clips keeps
 its source a few days so this works. The slow parts (video, audio, the AI) are replaced by stand-ins."""
 import json, os, sys, tempfile, time
-os.environ["PEAKCUT_DATA"] = tempfile.mkdtemp(prefix="pc-anyway-")
-os.environ.update(DATABASE_URL="", PEAKCUT_VERIFY_EMAIL="0", PEAKCUT_KEEP_SOURCE="0", PEAKCUT_TIDY="1")
+os.environ["VELOCLIP_DATA"] = tempfile.mkdtemp(prefix="pc-anyway-")
+os.environ.update(DATABASE_URL="", VELOCLIP_VERIFY_EMAIL="0", VELOCLIP_KEEP_SOURCE="0", VELOCLIP_TIDY="1")
 sys.path.insert(0, ".")
 from pathlib import Path   # noqa: E402
 import numpy as np   # noqa: E402
