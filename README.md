@@ -64,7 +64,3 @@ Settings can be configured in the dashboard (**Settings → AI** and **Settings 
 ```bash
 python tests/run.py
 ```
-
-## License
-
-[MIT](LICENSE)
